@@ -1,7 +1,7 @@
 {
  "meta": {
   "start_date": "2026-10-22",
-  "last_processed": "2026-12-03",
+  "last_processed": "2026-12-04",
   "initial_cash": 100000,
   "created_utc": "2026-10-22T18:15:33+00:00",
   "params": {
@@ -81,34 +81,37 @@
    "key": "A",
    "name": "A 趨勢動能",
    "desc": "進場：站上 20 日與 60 日均線，且 20 日漲幅在標的池前 5 名。出場：跌破 20 日均線，或自成交價虧損 8% 停損。",
-   "cash": 86092.95,
-   "positions": {},
-   "pending": [
-    {
-     "side": "buy",
-     "code": "1303",
-     "target_amount": 17218.59,
-     "reason": "20日漲幅 10.2%，站上60日均線",
-     "score": 0.1024,
-     "signal_date": "2026-12-03"
+   "cash": 35441.95,
+   "positions": {
+    "1303": {
+     "shares": 61,
+     "entry_price": 278.0,
+     "entry_date": "2026-12-04",
+     "cost_basis": 16972.0,
+     "days_held": 1,
+     "entry_reason": "20日漲幅 10.2%，站上60日均線",
+     "last_price": 263.0
     },
-    {
-     "side": "buy",
-     "code": "6446",
-     "target_amount": 17218.59,
-     "reason": "20日漲幅 8.9%，站上60日均線",
-     "score": 0.0886,
-     "signal_date": "2026-12-03"
+    "6446": {
+     "shares": 13,
+     "entry_price": 1280.0,
+     "entry_date": "2026-12-04",
+     "cost_basis": 16654.0,
+     "days_held": 1,
+     "entry_reason": "20日漲幅 8.9%，站上60日均線",
+     "last_price": 1250.0
     },
-    {
-     "side": "buy",
-     "code": "2603",
-     "target_amount": 17218.59,
-     "reason": "20日漲幅 4.1%，站上60日均線",
-     "score": 0.0405,
-     "signal_date": "2026-12-03"
+    "2603": {
+     "shares": 63,
+     "entry_price": 270.0,
+     "entry_date": "2026-12-04",
+     "cost_basis": 17025.0,
+     "days_held": 1,
+     "entry_reason": "20日漲幅 4.1%，站上60日均線",
+     "last_price": 266.5
     }
-   ],
+   },
+   "pending": [],
    "fills": [
     {
      "date": "2026-10-22",
@@ -461,6 +464,39 @@
      "fee": 14,
      "tax": 48,
      "reason": "跌破20日均線"
+    },
+    {
+     "date": "2026-12-04",
+     "code": "1303",
+     "side": "buy",
+     "price": 278.0,
+     "shares": 61,
+     "amount": 16958.0,
+     "fee": 14,
+     "tax": 0,
+     "reason": "20日漲幅 10.2%，站上60日均線"
+    },
+    {
+     "date": "2026-12-04",
+     "code": "6446",
+     "side": "buy",
+     "price": 1280.0,
+     "shares": 13,
+     "amount": 16640.0,
+     "fee": 14,
+     "tax": 0,
+     "reason": "20日漲幅 8.9%，站上60日均線"
+    },
+    {
+     "date": "2026-12-04",
+     "code": "2603",
+     "side": "buy",
+     "price": 270.0,
+     "shares": 63,
+     "amount": 17010.0,
+     "fee": 15,
+     "tax": 0,
+     "reason": "20日漲幅 4.1%，站上60日均線"
     }
    ],
    "trades": [
@@ -853,11 +889,17 @@
      "equity": 86092.95,
      "cash": 86092.95,
      "n_pos": 0
+    },
+    {
+     "date": "2026-12-04",
+     "equity": 84524.45,
+     "cash": 35441.95,
+     "n_pos": 3
     }
    ],
    "skipped": [],
    "gaps": [],
-   "fees_total": 482.0,
+   "fees_total": 525.0,
    "tax_total": 817.0
   },
   "B": {
@@ -871,21 +913,28 @@
      "entry_price": 41.4,
      "entry_date": "2026-11-19",
      "cost_basis": 18106.8,
-     "days_held": 11,
+     "days_held": 12,
      "entry_reason": "RSI 30 超賣，仍在200日均線之上",
-     "last_price": 39.1
+     "last_price": 39.8
     },
     "2890": {
      "shares": 445,
      "entry_price": 38.55,
      "entry_date": "2026-11-20",
      "cost_basis": 17169.75,
-     "days_held": 10,
+     "days_held": 11,
      "entry_reason": "RSI 29 超賣，仍在200日均線之上",
-     "last_price": 39.0
+     "last_price": 40.0
     }
    },
-   "pending": [],
+   "pending": [
+    {
+     "side": "sell",
+     "code": "2890",
+     "reason": "RSI 回升至 50",
+     "signal_date": "2026-12-04"
+    }
+   ],
    "fills": [
     {
      "date": "2026-10-30",
@@ -1267,6 +1316,12 @@
      "equity": 87690.35,
      "cash": 53248.65,
      "n_pos": 2
+    },
+    {
+     "date": "2026-12-04",
+     "equity": 88441.25,
+     "cash": 53248.65,
+     "n_pos": 2
     }
    ],
    "skipped": [],
@@ -1285,48 +1340,63 @@
      "entry_price": 252.5,
      "entry_date": "2026-12-01",
      "cost_basis": 18953.5,
-     "days_held": 3,
+     "days_held": 4,
      "entry_reason": "外資連 3 日買超，3日買超佔均量 269.5%",
-     "last_price": 269.5
+     "last_price": 266.5
     },
     "2408": {
      "shares": 48,
      "entry_price": 390.0,
      "entry_date": "2026-12-02",
      "cost_basis": 18736.0,
-     "days_held": 2,
+     "days_held": 3,
      "entry_reason": "外資連 3 日買超，3日買超佔均量 52.0%",
-     "last_price": 369.0
+     "last_price": 358.5
     },
     "2344": {
      "shares": 149,
      "entry_price": 127.5,
      "entry_date": "2026-12-02",
      "cost_basis": 19013.5,
-     "days_held": 2,
+     "days_held": 3,
      "entry_reason": "外資連 3 日買超，3日買超佔均量 34.2%",
-     "last_price": 120.0
+     "last_price": 118.0
     },
     "3231": {
      "shares": 109,
      "entry_price": 165.5,
      "entry_date": "2026-12-03",
      "cost_basis": 18054.5,
-     "days_held": 1,
+     "days_held": 2,
      "entry_reason": "外資連 3 日買超，3日買超佔均量 32.2%",
-     "last_price": 167.0
+     "last_price": 164.0
     },
     "2395": {
      "shares": 29,
      "entry_price": 620.0,
      "entry_date": "2026-12-03",
      "cost_basis": 17995.0,
-     "days_held": 1,
+     "days_held": 2,
      "entry_reason": "外資連 3 日買超，3日買超佔均量 15.7%",
-     "last_price": 638.0
+     "last_price": 616.0
     }
    },
-   "pending": [],
+   "pending": [
+    {
+     "side": "sell",
+     "code": "2408",
+     "reason": "外資連續 2 日賣超",
+     "signal_date": "2026-12-04"
+    },
+    {
+     "side": "buy",
+     "code": "3665",
+     "target_amount": 18354.08,
+     "reason": "外資連 3 日買超，3日買超佔均量 21.0%",
+     "score": 0.21,
+     "signal_date": "2026-12-04"
+    }
+   ],
    "fills": [
     {
      "date": "2026-10-22",
@@ -2196,6 +2266,12 @@
      "equity": 93762.4,
      "cash": 1252.9,
      "n_pos": 5
+    },
+    {
+     "date": "2026-12-04",
+     "equity": 91770.4,
+     "cash": 1252.9,
+     "n_pos": 5
     }
    ],
    "skipped": [],
@@ -2214,9 +2290,9 @@
      "entry_price": 108.95,
      "entry_date": "2026-10-22",
      "cost_basis": 99992.15,
-     "days_held": 29,
+     "days_held": 30,
      "entry_reason": "基準：全額買進並持有",
-     "last_price": 99.2
+     "last_price": 96.4
     }
    },
    "pending": [],
@@ -2412,6 +2488,12 @@
     {
      "date": "2026-12-03",
      "equity": 90974.25,
+     "cash": 7.85,
+     "n_pos": 1
+    },
+    {
+     "date": "2026-12-04",
+     "equity": 88406.65,
      "cash": 7.85,
      "n_pos": 1
     }
@@ -2628,6 +2710,13 @@
    "at_utc": "2026-12-03T16:16:48+00:00",
    "processed": [
     "2026-12-03"
+   ],
+   "missing_prices": []
+  },
+  {
+   "at_utc": "2026-12-04T21:48:25+00:00",
+   "processed": [
+    "2026-12-04"
    ],
    "missing_prices": []
   }
